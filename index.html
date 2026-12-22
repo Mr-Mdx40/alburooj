@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مكتب البروج الهندسي</title>
+<meta name="claude:search" content="معاينة موقع مكتب البروج الهندسي: خرائط بيوت وبناء وإشراف، ومعه قسم للمكتبة والطباعة. فيه صفحات للخدمات والمشاريع والتواصل، ونموذج حجز استشارة هندسية ونموذج طلب طباعة مع رفع ملف. التصميم كحلي وأصفر ورسم بيت ينتقل من الخريطة إلى البناء. Arabic RTL website for an engineering office and print shop.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Changa:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--glaze:#0a4aa3;--deep:#00357b;--yel:#f6ff00;--buff:#fbfdc0;--buff-l:#fdfee6;--ink:#0b1d3a;--mute:#4a5a75;--line:#c9d3e2;--err:#a3161f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Changa","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:600;line-height:1.3;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,4.6vw,54px)}h2{font-size:clamp(27px,3.2vw,38px)}h3{font-size:21px}
+p{margin:0;max-width:62ch}ul,ol{margin:0;padding:0;list-style:none}a{color:inherit}
+svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.dark :focus-visible,.dark:focus-visible{outline-color:var(--yel)}
+.skip{position:absolute;inset-inline-start:-999px}.skip:focus{inset-inline-start:16px;top:8px;background:#fff;padding:10px 16px;z-index:99}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.band{padding-block:clamp(48px,6.5vw,92px)}
+.dark{background:var(--deep);color:#fff}.buff{background:var(--buff)}.pale{background:var(--buff-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 26px;border:2px solid transparent;border-radius:6px;font:700 17px/1.3 "IBM Plex Sans Arabic",Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+.main{background:var(--yel);color:var(--deep);border-color:var(--deep)}.main:hover{background:#e2ea00}.dark .main{border-color:var(--yel)}
+.line{border-color:currentColor;background:none;color:inherit}.line:hover{background:#ffffff1f}
+.buff .line:hover,.pale .line:hover{background:#fff8}
+.wa{background:#fff;color:var(--deep);border-color:var(--glaze)}.wa:hover{background:#e6eefa}
+.wa svg,.bar svg{width:22px;height:22px;flex:none}
+.miss{background:#ffe1dc;color:#7a1218;border-radius:3px;padding:1px 7px;font-weight:500;font-size:.92em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.note{background:var(--glaze);color:#fff;text-align:center;font-size:14px;padding:6px 16px}.note p{max-width:none}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:22px;min-height:72px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font:600 21px/1.2 "Changa",Tahoma,sans-serif;color:var(--deep);margin-inline-end:auto}
+.logo img{width:48px;height:48px;flex:none}
+nav{display:flex;gap:4px}nav a{display:flex;align-items:center;min-height:44px;padding:6px 12px;text-decoration:none;font-size:16px;font-weight:500;border-radius:4px}
+nav a:hover{background:var(--buff-l)}nav a[aria-current]{font-weight:700;box-shadow:inset 0 -4px var(--yel),inset 0 -5px var(--deep);border-radius:0}
+#menu{display:none}
+.bar{display:none}
+
+.view{display:none}.view.on{display:block}
+
+.hero{background:linear-gradient(#00357b,#0b55b8);color:#fff;overflow:hidden;position:relative}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
+.hero .txt{padding-block:40px 70px;display:grid;gap:20px;justify-items:start;position:relative;z-index:1}
+.hero .txt p{font-size:19px;color:#e6eefa}
+.hero svg{width:100%;height:auto;overflow:visible;align-self:end}
+.doors{display:grid;grid-template-columns:1.25fr 1fr}
+.doors a{display:grid;gap:4px;text-decoration:none;padding:26px max(20px,calc((100vw - 1240px)/2));position:relative}
+.doors a:first-child{background:#fff;padding-inline-end:40px}.doors a:last-child{background:var(--yel);padding-inline-start:40px}
+.doors b{font:600 24px/1.35 "Changa",Tahoma,sans-serif}.doors span{color:#33425c}
+.doors u{font-weight:700;color:var(--deep);text-underline-offset:5px}
+.doors a:hover u{text-decoration-thickness:3px}
+
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:center}
+.head{display:grid;gap:12px;margin-bottom:34px}
+.svc{display:grid}.svc li{padding:20px 0;border-top:1px solid var(--line);display:grid;gap:5px}.svc li:last-child{border-bottom:1px solid var(--line)}
+.plan{background:var(--deep);color:#fff;border-radius:4px;padding:18px}
+.plan svg{width:100%;height:auto}.cap{font-size:14px;margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:s}
+.steps li{counter-increment:s;padding:0 0 0 22px;display:grid;gap:6px;align-content:start}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--yel);color:var(--deep);font:700 21px/1 "Changa",sans-serif;margin-bottom:8px;z-index:1}
+.steps li{background:linear-gradient(#ffffff59,#ffffff59) 0 21px/100% 2px no-repeat}
+.steps li:last-child{background:none}.steps p{font-size:16px;color:#dbe6f7}
+
+.shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.shelf a{text-decoration:none;display:grid;grid-template-rows:auto 1fr;padding:0 10px}
+.shelf svg{width:100%;max-width:170px;margin-inline:auto;overflow:visible;transition:transform .18s}
+.shelf a:hover svg{transform:translateY(-6px)}
+.shelf div{border-top:9px solid var(--deep);margin-inline:-10px;padding:16px 12px 26px;display:grid;gap:3px;align-content:start}
+.shelf b{font:600 19px/1.4 "Changa",Tahoma,sans-serif}.shelf span{font-size:15px;color:#43403a;line-height:1.6}
+.shelf u{font-weight:700;font-size:15px;color:var(--deep);text-underline-offset:4px;margin-top:4px}
+.privacy{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start}
+.privacy svg{width:34px;height:40px}
+
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.proj figure{margin:0}.proj .pic{aspect-ratio:4/3;background:var(--glaze);display:grid;place-items:center;position:relative;overflow:hidden}
+.proj .pic svg{position:absolute;inset:0;width:100%;height:100%;opacity:.38}.proj .pic .miss{position:relative}
+.proj figcaption{display:grid;gap:8px;padding-top:14px}
+dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px}dt{color:var(--mute)}dd{margin:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
+
+.page{background:var(--deep);color:#fff;padding-block:clamp(36px,5vw,64px)}.page .w{display:grid;gap:12px}.page p{font-size:18px;color:#e6eefa}
+.page.lib{background:var(--buff);color:var(--ink)}.page.lib p{color:#33425c}
+
+.form{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+form{display:grid;gap:36px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:20px}legend{font:600 23px/1.4 "Changa",Tahoma,sans-serif;padding:0;margin-bottom:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.f{display:grid;gap:6px;align-content:start}.f>label,.f>.l{font-weight:700;font-size:16px}
+.f small{font-size:14px;color:var(--mute);line-height:1.6}
+input,select,textarea{width:100%;font:inherit;font-size:17px;color:var(--ink);background:#fff;border:1.5px solid #6b7a94;border-radius:5px;padding:10px 13px;min-height:50px}
+textarea{min-height:104px;resize:vertical}input[type=tel],input[type=number]{direction:ltr;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}.chips input{position:absolute;inset:0;opacity:0;min-height:0;height:100%;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:48px;padding:6px 17px;border:1.5px solid #6b7a94;border-radius:5px;background:#fff;font-weight:500}
+.chips label:hover span{border-color:var(--glaze);background:#eef3fb}
+.chips input:checked+span{background:var(--glaze);border-color:var(--glaze);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--deep);outline-offset:2px}
+.e{color:var(--err);font-weight:500;font-size:15px;line-height:1.6}.e:empty{display:none}.e:not(:empty)::before{content:"! ";font-weight:700}
+.bad input,.bad select,.bad textarea,.bad .chips span,.bad .drop{border-color:var(--err)}
+.drop{display:grid;justify-items:center;gap:4px;text-align:center;border:2px dashed #6b7a94;border-radius:6px;padding:26px 16px;background:var(--buff-l);cursor:pointer;position:relative}
+.drop.over,.drop:hover{background:var(--buff)}.drop input{position:absolute;inset:0;opacity:0;height:100%;cursor:pointer}
+.drop:focus-within{outline:3px solid var(--deep);outline-offset:2px}.drop b{text-decoration:underline;text-underline-offset:4px}
+.file{display:flex;gap:12px;align-items:center;justify-content:space-between;border:1.5px solid var(--glaze);border-radius:5px;padding:6px 14px;overflow-wrap:anywhere}
+.file button{border:0;background:none;color:var(--err);font:700 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;cursor:pointer;flex:none}
+[hidden]{display:none!important}
+aside{position:sticky;top:100px;display:grid;gap:22px}
+.iso{background:linear-gradient(#0b55b8,#0a4aa3);border-radius:4px;color:#fff;padding:16px}
+aside ol{display:grid;gap:12px;counter-reset:a}aside ol li{counter-increment:a;display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px}aside ol li::before{content:counter(a);font:700 21px/1.5 "Changa",sans-serif;color:var(--deep)}
+.done{border:2px solid var(--glaze);border-radius:6px;padding:clamp(20px,4vw,40px);display:grid;gap:20px}
+.done dl{border-block:1px solid var(--line);padding-block:18px}.done dd{font-weight:500;overflow-wrap:anywhere}
+.info{display:grid;gap:0}.info>div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}.info b{font-family:"Changa",Tahoma,sans-serif;font-size:19px;font-weight:600}
+.map{min-height:340px;display:grid;place-items:center;background:var(--buff-l);border:1.5px dashed #6b7a94;border-radius:4px;padding:20px;text-align:center}
+footer{background:var(--deep);color:#fff;padding-block:48px 36px;border-top:9px solid var(--yel)}
+footer .w{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:30px}footer h3{font-size:19px;margin-bottom:8px}
+footer .logo{color:#fff;margin:0 0 10px}footer li a{display:inline-flex;align-items:center;min-height:40px;text-underline-offset:5px}footer p{font-size:16px;color:#dbe6f7}
+#toast{position:fixed;inset-inline:16px;bottom:96px;margin:auto;width:fit-content;max-width:min(520px,100% - 32px);background:var(--ink);color:#fff;padding:14px 20px;border-radius:6px;z-index:50;border:1px solid #fff5}
+@media(max-width:1080px){
+ #menu{display:inline-flex;min-height:46px;padding:6px 16px}header .wa{display:none}
+ nav{display:none;position:absolute;inset:100% 0 auto;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 20px 16px}nav.open{display:flex}nav a{min-height:50px;font-size:18px}
+ .bar{display:flex;gap:10px;position:fixed;inset:auto 0 0;z-index:15;background:#fff;border-top:1px solid var(--line);padding:9px 16px calc(9px + env(safe-area-inset-bottom,0px))}.bar .btn{flex:1;padding-inline:12px;min-height:50px;font-size:16px}
+ body{padding-bottom:70px}
+ .shelf{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px}
+}
+@media(max-width:820px){
+ .hero .w,.split,.form,.doors,.map-row{grid-template-columns:minmax(0,1fr)}
+ .hero .w{gap:0}.hero .txt{padding-block:30px 6px;gap:14px}.hero .txt p{font-size:17px}.hero .txt .btn{display:none}.hero svg text{font-size:35px}
+ .doors a,.doors a:first-child,.doors a:last-child{padding:18px 20px}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .steps li,.steps li:last-child{background:linear-gradient(#ffffff59,#ffffff59) calc(100% - 21px) 0/2px 100% no-repeat;grid-template-columns:44px minmax(0,1fr);column-gap:16px;padding:0 0 24px}.steps li:last-child{background:none;padding:0}
+ .steps li::before{grid-row:1/3;margin:0}
+ .proj{grid-template-columns:minmax(0,1fr)}aside{position:static}#consult aside{order:0}
+ footer .w{grid-template-columns:repeat(2,minmax(0,1fr))}footer .w>div:first-child{grid-column:1/-1}
+}
+@media(max-width:520px){.w{width:calc(100% - 32px)}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.info>div{grid-template-columns:minmax(0,1fr);gap:2px}.shelf svg{max-width:130px}.logo{font-size:18px}.note{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#home" id="skip">انتقل إلى المحتوى</a>
+<div class="note"><p>معاينة للتصميم: الطلبات لا تصل للمكتب بعد، والمعلومات المظللة بالأحمر ناقصة.</p></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M12 2.5a9.4 9.4 0 0 0-8 14.3L2.7 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.6 7.3c.5-.2.9 0 1.1.5l.6 1.4c.1.4 0 .7-.6 1.4.8 1.5 1.9 2.5 3.5 3.2.7-.8.9-1.1 1.4-.9l1.5.8c.5.2.5.6.4 1-.4 1.2-1.7 1.8-2.9 1.5-3.200-.7-5.700-3.200-6.400-6.100-.200-1.200.400-2.400 1.400-2.800Z" fill="currentColor"/></symbol>
+<pattern id="br" width="24" height="16" patternUnits="userSpaceOnUse"><rect width="24" height="16" fill="#e2b98a"/><g fill="#c67f4b"><rect x="1" y="1" width="22" height="6.500"/><rect x="-11" y="9" width="22" height="6.500"/><rect x="13" y="9" width="22" height="6.500"/></g><rect x="1" y="1" width="22" height="6.500" fill="#d08e5a"/></pattern>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe7a6"/><stop offset="1" stop-color="#f6bd6a"/></linearGradient>
+<symbol id="planart" viewBox="-14 -34 634 368">
+<g fill="#ffffff14"><rect x="0" y="0" width="450" height="300"/></g>
+<g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="square"><path d="M0 0H450V300H0ZM150 0V300M0 135H150M0 195H66M66 135V195M150 150H450M285 0V150M375 150V300M375 225H450"/></g>
+<g stroke="#00357b" stroke-width="9"><path d="M150 148v34M100 135h32M66 154v26M150 215v32M200 150h40M310 150h36M375 168h0V204M450 172v32"/></g>
+<g fill="none" stroke="#fff" stroke-width="1.600"><path d="M450 0H600V300H450M450 150H600" stroke-dasharray="7 6"/><path d="M450 172a32 32 0 0 1 32 32h-32M200 150v-40a40 40 0 0 1 40 40M310 150v-36a36 36 0 0 1 36 36M100 135v-32a32 32 0 0 1 32 32"/><path d="M387 229v67M399 229v67M411 229v67M423 229v67M435 229v67"/><path d="M0-16H600M0-22v12M600-22v12M450-22v12"/></g>
+<g stroke="#a9c8f0" stroke-width="4"><path d="M40 0h60M190 0h60M330 0h80M40 300h60M220 300h90M0 40v50M0 225v45"/></g>
+<rect x="488" y="184" width="86" height="82" rx="14" fill="none" stroke="#f0dcb6" stroke-width="2"/><g fill="none" stroke="#f0dcb6" stroke-width="2"><circle cx="560" cy="38" r="20"/><circle cx="560" cy="38" r="8"/><circle cx="492" cy="108" r="13"/></g>
+</symbol>
+</defs></svg>
+
+<header><div class="w">
+<a class="logo" href="#home"><img src="logo-navy.png" alt="" width="48" height="48"><span>مكتب البروج الهندسي</span></a>
+<nav id="nav" aria-label="القائمة الرئيسية"><a href="#engineering">الخدمات الهندسية</a><a href="#projects">مشاريعنا</a><a href="#library">المكتبة والطباعة</a><a href="#about">من نحن</a><a href="#contact">اتصل بنا</a></nav>
+<button class="btn wa" data-wa type="button"><svg aria-hidden="true"><use href="#wa"/></svg>واتساب</button>
+<button class="btn wa" id="menu" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
+</div></header>
+
+<main id="mainc" tabindex="-1" style="outline:0">
+
+<section class="view on" id="v-home">
+<div class="hero dark"><div class="w">
+<div class="txt"><h1>نرسم خريطة بيتك، ونبنيه، ونشرف عليه</h1><p>مكتب هندسي واحد يتابع معك من قياس قطعة الأرض إلى استلام البيت.</p><a class="btn main" href="#consult">احجز استشارة هندسية</a></div>
+<svg viewBox="0 0 900 540" role="img" aria-label="بيت من طابقين: يمينه مرسوم كخريطة، ووسطه طابوق قيد البناء، ويساره مكتمل">
+<!-- نجوم -->
+<g fill="#fff"><circle cx="60" cy="70" r="2"/><circle cx="170" cy="30" r="1.500"/><circle cx="250" cy="95" r="2"/><circle cx="20" cy="190" r="1.500"/><circle cx="880" cy="190" r="2"/><circle cx="870" cy="40" r="1.500"/><circle cx="560" cy="24" r="1.500"/></g>
+<!-- رافعة -->
+<g stroke="#7fa6de" stroke-width="3" fill="none"><path d="M438 200V36M456 200V36M438 60l18 22-18 22 18 22-18 22 18 22-18 22M438 36h18l-9-26zM250 44H540M250 56H540M250 44l12 12 12-12 12 12 12-12 12 12 12-12 12 12 12-12 12 12 12-12 12 12 12-12 12 12 12-12 12 12 12-12M447 10 280 44M447 10l80 34M330 56v50"/></g><rect x="506" y="56" width="32" height="22" fill="#7fa6de"/><rect x="314" y="106" width="32" height="13" fill="#c67f4b"/>
+<!-- أرض -->
+<rect x="-2500" y="486" width="6000" height="60" fill="#00245a"/><rect x="-2500" y="486" width="6000" height="4" fill="#7fa6de"/>
+<!-- نخلة -->
+<g><path d="M40 488c4-70 2-130-6-190h13c9 60 12 120 9 190z" fill="#8a5a34"/><g fill="none" stroke="#3f8f6b" stroke-width="10" stroke-linecap="round"><path d="M41 298c-24-34-56-34-76-6M41 298c-32-10-58 8-64 42M41 298c-8-40-34-58-60-54M41 298c10-44 36-58 62-46M41 298c30-30 60-24 72 4M41 298c30-8 50 12 54 40"/></g></g>
+<!-- الجزء المكتمل -->
+<g><rect x="96" y="176" width="240" height="312" fill="#f0dcb6"/><rect x="96" y="176" width="26" height="312" fill="#fbf0d6"/><rect x="84" y="164" width="256" height="16" fill="#fff"/><rect x="84" y="180" width="256" height="6" fill="#c9b184"/><rect x="84" y="326" width="256" height="14" fill="#fff"/><rect x="84" y="340" width="256" height="7" fill="#c9b184"/>
+<rect x="150" y="212" width="150" height="114" fill="#0a4aa3"/><rect x="156" y="218" width="66" height="108" fill="url(#gl)"/><rect x="228" y="218" width="66" height="108" fill="url(#gl)"/><path d="M156 218h14c0 40-4 78-14 108zM294 218h-14c0 40 4 78 14 108z" fill="#fff8"/>
+<g stroke="#00357b" stroke-width="3"><path d="M134 286h182M144 286v40M160 286v40M176 286v40M192 286v40M208 286v40M224 286v40M240 286v40M256 286v40M272 286v40M288 286v40M304 286v40"/></g>
+<rect x="124" y="380" width="80" height="62" fill="#0a4aa3"/><rect x="129" y="385" width="33" height="52" fill="url(#gl)"/><rect x="167" y="385" width="32" height="52" fill="url(#gl)"/><rect x="118" y="442" width="92" height="7" fill="#fff"/>
+<rect x="232" y="366" width="76" height="122" fill="#8f3416"/><rect x="239" y="373" width="62" height="115" fill="#b3451f"/><path d="M270 373v115M247 384h16v36h-16zM278 384h16v36h-16zM247 432h16v44h-16zM278 432h16v44h-16z" fill="none" stroke="#7a2a10" stroke-width="2.500"/><circle cx="275" cy="427" r="3" fill="#ffe7a6"/><rect x="222" y="350" width="96" height="10" fill="#00357b"/><path d="M222 482h96v6h-96z" fill="#fff"/>
+<rect x="110" y="132" width="52" height="32" rx="4" fill="#d5e2f3"/><path d="M110 143h52M110 153h52" stroke="#9db6d8" stroke-width="2"/></g>
+<!-- الطابوق -->
+<g><path d="M336 176H560V192H584V224H560V256H584V288H560V336H584V368H560V400H584V432H560V464H584V488H336Z" fill="url(#br)"/>
+<rect x="336" y="164" width="236" height="15" fill="#b9c4c2"/><rect x="336" y="326" width="240" height="17" fill="#b9c4c2"/><rect x="336" y="176" width="17" height="312" fill="#a9b6b4"/><rect x="452" y="176" width="16" height="312" fill="#a9b6b4"/>
+<rect x="374" y="222" width="60" height="74" fill="#00357b"/><rect x="488" y="222" width="54" height="74" fill="#00357b"/><rect x="374" y="384" width="60" height="104" fill="#00357b"/><rect x="488" y="384" width="54" height="66" fill="#00357b"/><g fill="#b9c4c2"><rect x="366" y="213" width="76" height="10"/><rect x="480" y="213" width="70" height="10"/><rect x="366" y="375" width="76" height="10"/><rect x="480" y="375" width="70" height="10"/></g>
+<g stroke="#e8b48a" stroke-width="2.500"><path d="M341 164v-28M348 164v-34M456 164v-30M464 164v-26M552 164v-32M560 164v-26"/></g>
+<g stroke="#ffe7a6" stroke-width="3.500" fill="none"><path d="M360 488V196M478 488V196M352 270H486M352 420H486M360 420l118-150"/></g><rect x="348" y="264" width="142" height="7" fill="#8a5a34"/><rect x="348" y="414" width="142" height="7" fill="#8a5a34"/>
+<g><circle cx="410" cy="219" r="8" fill="#ffd257"/><path d="M400 219h20v3h-20z" fill="#f0b429"/><path d="M401 229h18l3 22h-24z" fill="#b3451f"/><path d="M402 250h7v14h-7zM412 250h7v14h-7z" fill="#0b1d3a"/></g></g>
+<!-- الخريطة -->
+<g fill="none" stroke="#fff" stroke-width="2.400"><path d="M584 164H800V488M584 180H800M584 326H800M584 342H800M620 214h60v82h-60zM650 214v82M712 214h60v82h-60zM742 214v82M620 382h130v106M620 382v106M620 404h130M620 426h130M620 448h130M620 468h130"/></g>
+<g fill="none" stroke="#a9c8f0" stroke-width="1.500"><path d="M584 142H800M584 136v12M800 136v12M826 164V488M820 164h12M820 326h12M820 488h12" /><path d="M800 164 730 74 660 30 584 74 584 164M730 74 584 74M660 30V164" stroke-dasharray="4 6"/></g>
+<g fill="#ffe7a6"><circle cx="660" cy="30" r="6"/><circle cx="730" cy="74" r="4.500"/><circle cx="584" cy="74" r="4.500"/><circle cx="800" cy="164" r="5"/><circle cx="660" cy="164" r="3.500"/><circle cx="584" cy="164" r="3.500"/><circle cx="800" cy="326" r="4"/><circle cx="800" cy="488" r="4"/></g>
+<g fill="#fff" font-family="Changa,Tahoma" font-size="25" font-weight="600" text-anchor="middle"><text x="694" y="526">الخريطة</text><text x="455" y="526">البناء</text><text x="216" y="526">الاستلام</text></g>
+</svg></div></div>
+<div class="doors"><a href="#engineering"><b>أريد أبني بيت</b><span>خرائط البيوت، تنفيذ البناء، الإشراف الهندسي</span><u>ادخل القسم الهندسي</u></a><a href="#library"><b>أريد أطبع أو أشتري قرطاسية</b><span>أطاريح، ملازم، تيشيرتات وأكواب، إعلانات ضوئية</span><u>ادخل المكتبة والطباعة</u></a></div>
+
+<div class="band"><div class="w split">
+<div><div class="head"><h2>ثلاث خدمات، تأخذها كلها أو واحدة منها</h2></div><ul class="svc" data-services></ul></div>
+<figure class="plan" style="margin:0"><div data-plan></div><figcaption class="cap">رسم توضيحي لطابق أرضي على قطعة 200 م² (10 × 20)، وليس مشروعاً منفذاً.</figcaption></figure>
+</div></div>
+
+<div class="band dark"><div class="w"><div class="head"><h2>كيف نمشي بالعمل معك</h2></div><ol class="steps" data-steps></ol></div></div>
+
+<div class="band"><div class="w"><div class="head"><h2>مشاريعنا</h2><p>صورة وخريطة لكل بيت، مع المساحة وعدد الطوابق.</p></div><div class="proj" data-proj></div><div class="row"><a class="btn wa" href="#projects">شاهد كل المشاريع</a></div></div></div>
+
+<div class="band buff"><div class="w"><div class="head"><h2>داخل المكتب: مكتبة وطباعة</h2><p>اختر الخدمة وأرسل ملفك من الموقع، ثم استلم الطلب من المكتب.</p></div><div class="shelf" data-shelf></div></div></div>
+</section>
+
+<section class="view" id="v-engineering">
+<div class="page dark"><div class="w"><h1>الخدمات الهندسية</h1><p>خريطة تناسب أرضك وعائلتك، وبناء يلتزم بها، وإشراف يحمي حقك.</p></div></div>
+<div class="band"><div class="w split"><figure class="plan" style="margin:0"><div data-plan></div><figcaption class="cap">رسم توضيحي لطابق أرضي على قطعة 200 م² (10 × 20)، وليس مشروعاً منفذاً.</figcaption></figure><div><h2 style="margin-bottom:24px">ماذا نقدم</h2><ul class="svc" data-services></ul></div></div></div>
+<div class="band dark"><div class="w"><div class="head"><h2>مراحل العمل</h2></div><ol class="steps" data-steps></ol></div></div>
+<div class="band pale"><div class="w split"><div class="head" style="margin:0"><h2>جهّز هذه المعلومات قبل الاستشارة</h2><p>كلما كانت أوضح، كان الجواب أدق. إذا نقص شيء منها، احجز ونكمله معك.</p><div class="row" style="margin-top:14px"><a class="btn main" href="#consult">احجز استشارة هندسية</a></div></div>
+<ul class="svc"><li><b>مساحة القطعة وأبعادها</b>الواجهة والنزال بالمتر.</li><li><b>موقع الأرض</b>المحافظة والمنطقة، وهل القطعة ركن.</li><li><b>عدد الطوابق والغرف</b>حاجة العائلة الآن وبعد سنوات.</li><li><b>صورة سند الأرض</b>تجلبها معك للمكتب، ولا نطلبها من الموقع.</li></ul></div></div>
+</section>
+
+<section class="view" id="v-projects">
+<div class="page dark"><div class="w"><h1>مشاريعنا</h1><p>كل مشروع بصورته وخريطته ومساحته وعدد طوابقه.</p></div></div>
+<div class="band"><div class="w"><div class="proj" data-proj></div></div></div>
+<div class="band pale"><div class="w"><div class="head" style="margin:0"><h2>عندك قطعة أرض؟</h2><p>أرسل مساحتها وموقعها، ونحدد معك موعد استشارة.</p></div><div class="row" style="margin-top:20px"><a class="btn main" href="#consult">احجز استشارة هندسية</a></div></div></div>
+</section>
+
+<section class="view" id="v-library">
+<div class="page lib"><div class="w"><h1>المكتبة والطباعة</h1><p>أرسل ملفك من الموبايل. يتواصل معك الموظف بالسعر وموعد الاستلام قبل أن نبدأ الطباعة.</p><div class="row" style="margin-top:12px"><a class="btn main" href="#print">أرسل طلب طباعة</a></div></div></div>
+<div class="band pale" style="padding-bottom:40px"><div class="w"><div class="shelf" data-shelf></div></div></div>
+<div class="band"><div class="w split"><div><h2 style="margin-bottom:20px">الأسعار</h2><dl><dt>طباعة صفحة A4 أسود</dt><dd><span class="miss">[ناقص: السعر]</span></dd><dt>طباعة صفحة A4 ملون</dt><dd><span class="miss">[ناقص: السعر]</span></dd><dt>تجليد أطروحة</dt><dd><span class="miss">[ناقص: السعر]</span></dd><dt>تيشيرت مطبوع</dt><dd><span class="miss">[ناقص: السعر]</span></dd><dt>كوب مطبوع</dt><dd><span class="miss">[ناقص: السعر]</span></dd><dt>إعلان ضوئي</dt><dd>حسب القياس، بعد إرسال الطلب</dd></dl></div>
+<div data-privacy></div></div></div>
+</section>
+
+<section class="view" id="v-consult">
+<div class="page dark"><div class="w"><h1>احجز استشارة هندسية</h1><p>املأ ما تعرفه. يتصل بك المكتب لتثبيت الموعد.</p></div></div>
+<div class="band"><div class="w form">
+<form id="fc" novalidate>
+<fieldset><legend>الخدمة والأرض</legend>
+<div class="f" role="radiogroup" aria-labelledby="l-svc"><span class="l" id="l-svc">ما الذي تحتاجه؟</span><div class="chips" data-chips="c-svc|خريطة بيت|تنفيذ بناء|إشراف هندسي|لست متأكداً" data-label="الخدمة" data-req="اختر خدمة، أو اختر «لست متأكداً»."></div></div>
+<div class="two"><div class="f"><label for="c-area">مساحة الأرض (م²)</label><input id="c-area" type="text" inputmode="numeric" data-label="مساحة الأرض" data-req="اكتب مساحة الأرض بالمتر المربع، مثل 200." data-type="area"></div>
+<div class="f"><label for="c-place">موقع الأرض</label><input id="c-place" data-label="موقع الأرض" data-req="اكتب المحافظة والمنطقة."><small>المحافظة والمنطقة</small></div></div>
+<div class="f" role="radiogroup" aria-labelledby="l-fl"><span class="l" id="l-fl">عدد الطوابق</span><div class="chips" data-chips="c-fl|طابق واحد|طابقان|ثلاثة طوابق|لم أقرر" data-label="الطوابق" data-req="اختر عدد الطوابق، أو اختر «لم أقرر»."></div></div>
+</fieldset>
+<fieldset><legend>الموعد</legend>
+<div class="f" role="radiogroup" aria-labelledby="l-how"><span class="l" id="l-how">كيف تفضل الاستشارة؟</span><div class="chips" data-chips="c-how|في المكتب|اتصال هاتفي|واتساب" data-label="طريقة الاستشارة" data-req="اختر طريقة الاستشارة."></div></div>
+<div class="two"><div class="f"><label for="c-day">اليوم المفضل</label><input id="c-day" type="date" data-label="اليوم المفضل" data-req="اختر يوماً من اليوم فصاعداً." data-type="date"></div>
+<div class="f" role="radiogroup" aria-labelledby="l-t"><span class="l" id="l-t">الوقت</span><div class="chips" data-chips="c-t|صباحاً|عصراً" data-label="الوقت" data-req="اختر الوقت المناسب."></div></div></div>
+</fieldset>
+<fieldset><legend>كيف نتواصل معك</legend>
+<div class="two"><div class="f"><label for="c-name">الاسم</label><input id="c-name" autocomplete="name" data-label="الاسم" data-req="اكتب اسمك حتى نعرف بمن نتصل."></div>
+<div class="f"><label for="c-tel">رقم الموبايل</label><input id="c-tel" type="tel" inputmode="tel" autocomplete="tel" data-label="الموبايل" data-req="اكتب رقم الموبايل حتى نتصل بك." data-type="tel"><small>11 رقماً، يبدأ بـ 07</small></div></div>
+<div class="f"><label for="c-note">ملاحظات (اختياري)</label><textarea id="c-note" data-label="ملاحظات"></textarea><small>مثلاً: عدد الغرف، قطعة ركن، موعد البدء بالبناء.</small></div>
+</fieldset>
+<div><button class="btn main">أرسل طلب الاستشارة</button></div>
+</form>
+<div class="done" id="fc-done" tabindex="-1" hidden></div>
+<aside><div class="iso"><svg id="iso" viewBox="0 0 400 330" role="img" aria-label="رسم للبيت حسب المساحة وعدد الطوابق"></svg><p class="cap" id="isocap" aria-live="polite"></p></div>
+<div><h3 style="margin-bottom:10px">ماذا يحدث بعد الإرسال</h3><ol><li>يصل طلبك إلى موظف المكتب.</li><li>يتصل بك لتثبيت اليوم والساعة.</li><li>تبدأ الاستشارة وتعرف الخطوة التالية.</li></ol></div></aside>
+</div></div>
+</section>
+
+<section class="view" id="v-print">
+<div class="page lib"><div class="w"><h1>أرسل طلب طباعة</h1><p>يراجع الموظف طلبك ويتصل بك بالسعر. لا نطبع قبل موافقتك.</p></div></div>
+<div class="band"><div class="w form">
+<form id="fp" novalidate>
+<fieldset><legend>ماذا تريد؟</legend>
+<div class="f"><label for="p-type">نوع الطلب</label><select id="p-type" data-label="نوع الطلب" data-req="اختر نوع الطلب."><option value="">اختر من القائمة</option><option value="thesis">أطروحة أو رسالة ماجستير</option><option value="research">بحث تخرج</option><option value="book">ملزمة أو كتاب</option><option value="shirt">طباعة على تيشيرت</option><option value="mug">طباعة على كوب</option><option value="sign">إعلان ضوئي</option><option value="stat">قرطاسية</option></select></div>
+<div class="f" data-for="thesis research book shirt mug sign"><label for="p-file" id="p-flabel">الملف</label>
+<div class="drop" id="drop"><input id="p-file" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"><b>اختر ملفاً</b><small>PDF أو Word أو صورة، حتى 50 ميغابايت. ملف PDF أضمن لثبات الخطوط.</small></div>
+<div class="file" id="file" hidden><span id="fname"></span><button type="button" id="frm">احذف الملف</button></div><div class="e" id="p-file-e"></div></div>
+</fieldset>
+<fieldset data-for="thesis research book"><legend>تفاصيل الطباعة</legend>
+<div class="two"><div class="f" role="radiogroup" aria-labelledby="l-col"><span class="l" id="l-col">اللون</span><div class="chips" data-chips="p-col|أسود|ملون" data-label="اللون" data-req="اختر لون الطباعة."></div></div>
+<div class="f" role="radiogroup" aria-labelledby="l-side"><span class="l" id="l-side">الوجه</span><div class="chips" data-chips="p-side|وجه واحد|وجهان" data-label="الوجه" data-req="اختر وجهاً واحداً أو وجهين."></div></div>
+<div class="f"><label for="p-paper">نوع الورق</label><select id="p-paper" data-label="نوع الورق"><option>A4 عادي 80 غم</option><option>A4 سميك 100 غم</option><option>A5</option><option>انصحوني بالنوع المناسب</option></select></div>
+<div class="f"><label for="p-bind">التجليد</label><select id="p-bind" data-label="التجليد"><option>انصحوني بالنوع المناسب</option><option>تجليد فني بغلاف صلب</option><option>تجليد حراري</option><option>سلك (سبايرل)</option><option>بدون تجليد</option></select></div></div>
+</fieldset>
+<fieldset data-for="shirt"><legend>تفاصيل التيشيرت</legend><div class="two"><div class="f"><label for="p-size">القياسات</label><input id="p-size" data-label="القياسات" data-req="اكتب القياسات المطلوبة."><small>مثلاً: 2 وسط، 1 كبير</small></div><div class="f"><label for="p-shcol">لون التيشيرت</label><input id="p-shcol" data-label="لون التيشيرت" data-req="اكتب لون التيشيرت."></div></div></fieldset>
+<fieldset data-for="sign"><legend>قياس الإعلان</legend><div class="two"><div class="f"><label for="p-sw">العرض (سم)</label><input id="p-sw" inputmode="numeric" data-label="العرض (سم)" data-type="num" data-req="اكتب العرض بالسنتمتر."></div><div class="f"><label for="p-sh">الارتفاع (سم)</label><input id="p-sh" inputmode="numeric" data-label="الارتفاع (سم)" data-type="num" data-req="اكتب الارتفاع بالسنتمتر."></div></div></fieldset>
+<fieldset data-for="stat"><legend>قائمة القرطاسية</legend><div class="f"><label for="p-list">المواد والعدد</label><textarea id="p-list" data-label="المواد" data-req="اكتب المواد التي تحتاجها."></textarea><small>كل مادة بسطر، مثلاً: دفتر 100 ورقة، عدد 5</small></div></fieldset>
+<fieldset><legend>العدد والاستلام</legend>
+<div class="two"><div class="f" data-for="thesis research book shirt mug sign"><label for="p-n">عدد النسخ أو القطع</label><input id="p-n" inputmode="numeric" value="1" data-label="العدد" data-type="num" data-req="اكتب العدد، 1 أو أكثر."></div>
+<div class="f"><label for="p-day">متى تحتاجه؟</label><input id="p-day" type="date" data-label="موعد الاستلام" data-type="date" data-req="اختر يوماً من اليوم فصاعداً."><small>يؤكد الموظف الموعد معك.</small></div>
+<div class="f"><label for="p-name">الاسم</label><input id="p-name" autocomplete="name" data-label="الاسم" data-req="اكتب اسمك، لأن الطلب يُسلَّم به."></div>
+<div class="f"><label for="p-tel">رقم الموبايل</label><input id="p-tel" type="tel" inputmode="tel" autocomplete="tel" data-label="الموبايل" data-req="اكتب رقم الموبايل حتى نرسل لك السعر." data-type="tel"><small>11 رقماً، يبدأ بـ 07</small></div></div>
+<div class="f"><label for="p-note">ملاحظات (اختياري)</label><textarea id="p-note" data-label="ملاحظات"></textarea></div>
+</fieldset>
+<div><button class="btn main">أرسل الطلب</button></div>
+</form>
+<div class="done" id="fp-done" tabindex="-1" hidden></div>
+<aside><div data-privacy></div><div><h3 style="margin-bottom:10px">ماذا يحدث بعد الإرسال</h3><ol><li>يفتح الموظف الملف ويتأكد منه.</li><li>يتصل بك بالسعر وموعد الاستلام.</li><li>نطبع بعد موافقتك، وتستلم من المكتب.</li></ol></div></aside>
+</div></div>
+</section>
+
+<section class="view" id="v-about">
+<div class="page dark"><div class="w"><h1>من نحن</h1><p>مكتب هندسي لتصميم البيوت وبنائها والإشراف عليها، وداخله مكتبة تخدم الطلبة والمحلات.</p></div></div>
+<div class="band"><div class="w split"><div class="head" style="margin:0"><h2>من يستقبلك في المكتب</h2><p>القسم الهندسي يتابع الخرائط والبناء والإشراف. وقسم المكتبة يستلم ملفات الطباعة وطلبات القرطاسية والإعلانات. لكل قسم طلباته الخاصة من الموقع، فلا يتأخر عمل بسبب الآخر.</p><div class="row" style="margin-top:12px"><a class="btn main" href="#contact">زر المكتب أو اتصل بنا</a></div></div>
+<div class="info"><div><b>المهندسون</b><span><span class="miss">[ناقص: الأسماء والاختصاصات]</span></span></div><div><b>سنة التأسيس</b><span><span class="miss">[ناقص]</span></span></div><div><b>إجازة المكتب</b><span><span class="miss">[ناقص: رقم الإجازة أو هوية النقابة]</span></span></div><div><b>صورة المكتب</b><span><span class="miss">[ناقص]</span></span></div></div></div></div>
+</section>
+
+<section class="view" id="v-contact">
+<div class="page dark"><div class="w"><h1>اتصل بنا</h1><p>للبناء والخرائط، احجز موعداً قبل الزيارة. للمكتبة، تفضل مباشرة خلال الدوام.</p></div></div>
+<div class="band"><div class="w split map-row"><div><div class="info"><div><b>العنوان</b><span>بابل، القاسم، شارع مدرسة دجلة</span></div><div><b>الموبايل</b><span><a href="tel:+9647804245977"><bdi dir="ltr">0780 424 5977</bdi></a></span></div><div><b>واتساب</b><span><bdi dir="ltr">0780 424 5977</bdi></span></div><div><b>أوقات الدوام</b><span><span class="miss">[ناقص: الأيام والساعات]</span></span></div></div><div class="row"><button class="btn main" type="button" data-wa>راسلنا على واتساب</button></div></div>
+<div class="map"><div><h3>خريطة الوصول</h3><p style="margin-top:8px"><span class="miss">[ناقص: موقع المكتب على خرائط Google]</span></p></div></div></div></div>
+</section>
+</main>
+
+<footer class="dark"><div class="w">
+<div><a class="logo" href="#home"><img src="logo-yellow.png" alt="" width="48" height="48" style="width:64px;height:64px"><span>مكتب البروج الهندسي</span></a><p>خرائط بيوت، بناء، إشراف هندسي، ومكتبة وطباعة في القاسم، بابل.</p></div>
+<div><h3>القسم الهندسي</h3><ul><li><a href="#engineering">الخدمات الهندسية</a></li><li><a href="#projects">مشاريعنا</a></li><li><a href="#consult">احجز استشارة</a></li></ul></div>
+<div><h3>المكتبة</h3><ul><li><a href="#library">خدمات الطباعة</a></li><li><a href="#print">أرسل طلب طباعة</a></li></ul></div>
+<div><h3>المكتب</h3><ul><li><a href="#about">من نحن</a></li><li><a href="#contact">اتصل بنا</a></li></ul><p>بابل، القاسم، شارع مدرسة دجلة<br><a href="tel:+9647804245977"><bdi dir="ltr">0780 424 5977</bdi></a><br><span class="miss">[ناقص: أوقات الدوام]</span></p></div>
+</div></footer>
+<div class="bar"><button class="btn wa" type="button" data-wa><svg aria-hidden="true"><use href="#wa"/></svg>واتساب</button><a class="btn main" id="barcta" href="#consult">احجز استشارة</a></div>
+<div id="toast" role="status" hidden></div>
+
+<script>
+{
+// اكتب رقم الواتساب هنا بالصيغة الدولية بدون +، مثل 9647XXXXXXXXX
+const WHATSAPP='9647804245977';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fill=(k,h)=>$$(`[data-${k}]`).forEach(e=>e.innerHTML=h);
+
+fill('services',[['تصميم خرائط البيوت','نوزع الغرف حسب مساحة أرضك وحاجة عائلتك، ونعدل الخريطة معك قبل اعتمادها.'],['تنفيذ البناء','نبني البيت على الخريطة المعتمدة، من الأساس إلى التسليم.'],['الإشراف الهندسي','يبني مقاولك، ونتابع نحن الموقع ونتأكد أن التنفيذ مطابق للخريطة.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join(''));
+fill('steps',[['الاستشارة','نعرف مساحة الأرض وعدد الطوابق وما تحتاجه العائلة.'],['الخريطة الأولى','نرسم توزيع الغرف ونعرضه عليك.'],['التعديل والاعتماد','نعدل معك حتى توافق على الخريطة النهائية.'],['البناء والإشراف','ننفذ العمل، أو نشرف على مقاولك.'],['الاستلام','نفحص البيت معك قبل أن تستلمه.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join(''));
+
+const R=[[525,82,'حديقة'],[531,230,'كراج'],[367,72,'استقبال'],[217,72,'مطبخ'],[262,232,'هول'],[75,68,'غرفة نوم'],[78,254,'غرفة نوم'],[33,170,'حمام'],[413,194,'مدخل']];
+const D=[[225,'15 م بناء'],[525,'5 م أمامية']];
+fill('plan',`<svg viewBox="-14 -44 634 358" role="img" aria-label="خريطة طابق أرضي: غرفتا نوم وحمام ومطبخ وهول واستقبال ومدخل ودرج، وأمامها حديقة وكراج"><use href="#planart" x="-14" y="-34" width="634" height="368"/><g fill="#fff" text-anchor="middle" font-family="IBM Plex Sans Arabic,Tahoma" font-size="19" font-weight="500">${R.map(r=>`<text x="${r[0]}" y="${r[1]}"${/حمام|مدخل/.test(r[2])?' font-size="16"':''}>${r[2]}</text>`).join('')}<g font-size="15" fill="#a9c8f0">${D.map(d=>`<text x="${d[0]}" y="-25">${d[1]}</text>`).join('')}</g></g></svg>`);
+
+fill('proj',['بيت','بيت','بيت'].map(()=>`<figure><div class="pic"><svg viewBox="-14 -34 634 368" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#planart" x="-14" y="-34" width="634" height="368"/></svg><span class="miss">[ناقص: صورة المشروع]</span></div><figcaption><dl><dt>المساحة</dt><dd><span class="miss">[ناقص]</span></dd><dt>عدد الطوابق</dt><dd><span class="miss">[ناقص]</span></dd><dt>الموقع</dt><dd><span class="miss">[ناقص]</span></dd></dl></figcaption></figure>`).join(''));
+
+const art={
+thesis:'<path d="M30 40h92v100H30z" fill="#0a4aa3"/><path d="M30 40h13v100H30z" fill="#00357b"/><path d="M122 46h7v88h-7z" fill="#fff"/><g fill="#f3cf7a"><path d="M58 62h50v5H58zM66 74h34v4H66zM62 118h42v4H62z"/><circle cx="83" cy="97" r="9"/></g>',
+book:'<path d="M22 118h106v22H22z" fill="#b3451f"/><path d="M118 121h10v16h-10z" fill="#fff"/><path d="M30 96h96v22H30z" fill="#fff"/><path d="M30 96h9v22h-9z" fill="#00357b"/><path d="M39 102h80M39 107h80M39 112h80" stroke="#c8c1b0" stroke-width="1.500"/><g transform="rotate(-7 75 70)"><path d="M34 32h82v60H34z" fill="#fff"/><path d="M34 32h82v17H34z" fill="#2f6fc4"/><path d="M46 60h58M46 69h58M46 78h38" stroke="#6b7a94" stroke-width="3"/><g fill="none" stroke="#0b1d3a" stroke-width="2.500"><path d="M44 27v10M56 27v10M68 27v10M80 27v10M92 27v10M104 27v10"/></g></g>',
+stat:'<path d="M54 86h48l-5 54H59z" fill="#0a4aa3"/><path d="M54 86h48l-1 11H55z" fill="#2f6fc4"/><g><path d="M62 86 54 34l5-10 7 9 6 53z" fill="#e0a02c"/><path d="M54 34l5-10 7 9z" fill="#fbe6c2"/><path d="M78 86V26h11v60z" fill="#b3451f"/><path d="M78 26l5.500-11L89 26z" fill="#fbe6c2"/><path d="M92 86l9-48 9 2-9 46z" fill="#fff"/></g><path d="M112 128h30v12h-30z" fill="#fff"/><path d="M112 128h12v12h-12z" fill="#b3451f"/>',
+shirt:'<path d="M75 10a5 5 0 1 1 5 5c-4 1-5 3-5 7L40 36" fill="none" stroke="#0b1d3a" stroke-width="3"/><path d="M75 22l35 14" stroke="#0b1d3a" stroke-width="3"/><path d="M52 34 20 52l12 28 14-7v67h58V73l14 7 12-28-32-18c-8 12-38 12-46 0z" fill="#fff"/><path d="M104 73v67H92V50z" fill="#dfe6f0"/><path d="M58 98V80l17-15 17 15v18zM75 65v33" fill="none" stroke="#b3451f" stroke-width="4"/>',
+mug:'<path d="M104 76h12c22 0 22 42 0 42h-12" fill="none" stroke="#fff" stroke-width="10"/><path d="M36 60h72v68c0 8-5 12-12 12H48c-7 0-12-4-12-12z" fill="#fff"/><path d="M94 60h14v68c0 8-5 12-12 12h-8c5 0 6-4 6-12z" fill="#dfe6f0"/><ellipse cx="72" cy="60" rx="36" ry="7" fill="#5a3216"/><path d="M50 116V96l15-14 15 14v20z" fill="#2f6fc4"/><path d="M60 116v-14h10v14z" fill="#f3cf7a"/><path d="M60 46c-6-8 6-12 0-22M80 46c-6-8 6-12 0-22" fill="none" stroke="#fff" stroke-width="3"/>',
+sign:'<path d="M46 110h7v30h-7zM98 110h7v30h-7z" fill="#0b1d3a"/><path d="M6 32h138v82H6z" fill="#ffe7a655"/><path d="M14 40h122v68H14z" fill="#00357b"/><path d="M20 46h110v56H20z" fill="#ffe9ad"/><text x="75" y="85" text-anchor="middle" font-family="Changa,Tahoma" font-weight="700" font-size="31" fill="#b3451f">مفتوح</text>'};
+fill('shelf',[['thesis','أطاريح ورسائل','طباعة وتجليد الأطاريح ورسائل الماجستير وبحوث التخرج','أرسل ملفك'],['book','ملازم وكتب','تصميم وطباعة الملازم والكتب','اطلب ملزمة'],['stat','قرطاسية','دفاتر وأقلام ولوازم الدراسة والمكتب','أرسل قائمتك'],['shirt','تيشيرتات','طباعة صورة أو شعار أو نص','اطلب تيشيرت'],['mug','أكواب','للهدايا والمناسبات والشركات','اطلب كوباً'],['sign','إعلانات ضوئية','للمحلات والشركات والعيادات','اطلب إعلاناً']].map(([k,a,b,c])=>`<a href="#print" data-type="${k}"><svg viewBox="0 0 150 140" aria-hidden="true">${art[k]}</svg><div><b>${a}</b><span>${b}</span><u>${c}</u></div></a>`).join(''));
+
+fill('privacy',`<div class="privacy"><svg viewBox="0 0 34 40" aria-hidden="true"><path d="M8 18v-7a9 9 0 0 1 18 0v7" fill="none" stroke="#0a4aa3" stroke-width="4"/><rect x="2" y="17" width="30" height="21" rx="3" fill="#0a4aa3"/><circle cx="17" cy="27" r="3.500" fill="#fff"/></svg><div><h3>ملفك خاص</h3><p>يفتحه موظف الطباعة فقط، ونستخدمه لطلبك وحده. نحذفه بعد <span class="miss">[مقترح: 7 أيام]</span> من استلام الطلب، ويمكنك طلب حذفه قبل ذلك.</p></div></div>`);
+
+// أزرار الاختيار
+$$('[data-chips]').forEach(e=>{const [n,...o]=e.dataset.chips.split('|');e.innerHTML=o.map((t,i)=>`<label><input type="radio" name="${n}" id="${n}-${i}" value="${t}"><span>${t}</span></label>`).join('')});
+
+// التنقل بين الصفحات
+const titles={home:'',engineering:'الخدمات الهندسية',projects:'مشاريعنا',library:'المكتبة والطباعة',consult:'احجز استشارة',print:'طلب طباعة',about:'من نحن',contact:'اتصل بنا'};
+const nav=$('#nav'),menu=$('#menu');
+function shut(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
+function go(first){let k=location.hash.slice(1);if(!(k in titles))k='home';
+ $$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+k));
+ $$('#nav a').forEach(a=>{const h=a.hash.slice(1),on=h===k||(k==='consult'&&h==='engineering')||(k==='print'&&h==='library');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ const c=$('#barcta'),lib=k==='library';c.hidden=k==='consult'||k==='print'||k==='contact';c.href=lib?'#print':'#consult';c.textContent=lib?'أرسل طلب طباعة':'احجز استشارة';
+ document.title=(titles[k]?titles[k]+' | ':'')+'مكتب البروج الهندسي';shut();
+ if(!first){scrollTo(0,0);$('#mainc').focus({preventScroll:true})}}
+addEventListener('hashchange',()=>go());
+menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){shut();menu.focus()}});
+$('#skip').onclick=e=>{e.preventDefault();$('#mainc').focus()};
+
+let tt;function toast(t){const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,5000)}
+$$('[data-wa]').forEach(b=>b.onclick=()=>{if(WHATSAPP){const a=document.createElement('a');a.href='https://wa.me/'+WHATSAPP;a.target='_blank';a.rel='noopener';a.click()}else toast('هنا تفتح محادثة واتساب مع المكتب. الرقم ناقص ونضيفه قبل النشر.')});
+
+// رسم البيت حسب الاختيار
+const digits=s=>s.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).trim();
+function iso(){const a=+digits($('#c-area').value),ok=a>=30&&a<=5000,s=Math.min(1.15,Math.max(.72,Math.sqrt((ok?a:200)/200))),r=$('[name=c-fl]:checked'),n=r?[1,2,3,2][+r.id.slice(-1)]:2;
+ const P=(x,y,z)=>[200+(x-y)*.87*s,212+(x+y)*.5*s-z*s].map(v=>v.toFixed(1)).join(),q=(f,...p)=>`<path d="M${p.map(v=>P(...v)).join('L')}Z" fill="${f}"/>`;
+ let h=q('#00357b',[-90,-90,-7],[95,-90,-7],[95,95,-7],[-90,95,-7])+q('#a9c79b',[-90,-90,0],[95,-90,0],[95,95,0],[-90,95,0])+q('#e4d3ae',[30,60,0],[70,60,0],[70,95,0],[30,95,0]);
+ const x0=-72,x1=70,y0=-72,y1=48,H=44;h+=q('#0003',[x0,y1,0],[x1,y1,0],[x1+14,y1+14,0],[x0+14,y1+14,0]);
+ for(let i=0;i<n;i++){const z=i*H,t=z+H;h+=q('#f0dcb6',[x0,y1,z],[x1,y1,z],[x1,y1,t],[x0,y1,t])+q('#c9a873',[x1,y0,z],[x1,y1,z],[x1,y1,t],[x1,y0,t]);
+  for(const x of [-58,-14])h+=q('#0a4aa3',[x,y1,z+12],[x+30,y1,z+12],[x+30,y1,z+34],[x,y1,z+34]);
+  h+=i?q('#0a4aa3',[32,y1,z+12],[58,y1,z+12],[58,y1,z+34],[32,y1,z+34]):q('#b3451f',[36,y1,0],[56,y1,0],[56,y1,33],[36,y1,33]);
+  for(const y of [-56,-4])h+=q('#083a80',[x1,y,z+12],[x1,y+32,z+12],[x1,y+32,z+34],[x1,y,z+34]);
+  h+=q('#fff',[x0,y1,t-4],[x1,y1,t-4],[x1,y1,t],[x0,y1,t])+q('#e2d2b0',[x1,y0,t-4],[x1,y1,t-4],[x1,y1,t],[x1,y0,t])}
+ const T=n*H;h+=q('#fff',[x0,y0,T],[x1,y0,T],[x1,y1,T],[x0,y1,T])+q('#ded4bd',[x0+7,y0+7,T],[x1-7,y0+7,T],[x1-7,y1-7,T],[x0+7,y1-7,T]);
+ $('#iso').innerHTML=h;$('#isocap').textContent=(ok?`أرض ${a} م²`:'اكتب المساحة واختر الطوابق ليتغير الرسم')+(r?`، ${r.value}`:'')+'. رسم تقريبي وليس خريطة.'}
+$('#fc').addEventListener('input',iso);$('#fc').addEventListener('change',iso);
+
+// حقول طلب الطباعة حسب النوع
+const pt=$('#p-type');
+function type(){$$('#fp [data-for]').forEach(e=>e.hidden=!pt.value||!e.dataset.for.split(' ').includes(pt.value));
+ $('#p-flabel').textContent=/shirt|mug|sign/.test(pt.value)?'التصميم أو الصورة (اختياري)':'الملف'}
+pt.addEventListener('change',()=>{type();ferr('')});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-type]');if(a){again('fp');pt.value=a.dataset.type;type();setE(pt,'')}});
+
+// الملف
+let file=null;const fi=$('#p-file'),fbox=fi.closest('.f');
+function ferr(t){$('#p-file-e').textContent=t;fbox.classList.toggle('bad',!!t)}
+function setF(f){if(f){if(!/\.(pdf|docx?|jpe?g|png)$/i.test(f.name)){fi.value='';return ferr('هذا النوع لا نقدر نفتحه. احفظ الملف بصيغة PDF أو Word أو صورة، ثم اختره مرة ثانية.')}if(f.size>50*1048576){fi.value='';return ferr('الملف أكبر من 50 ميغابايت. صغّر حجمه، أو أرسله للمكتب بواتساب.')}if(!f.size){fi.value='';return ferr('الملف فارغ. اختر نسخة ثانية منه.')}}
+ file=f;fi.value='';ferr('');$('#drop').hidden=!!f;$('#file').hidden=!f;$('#fname').textContent=f?`${f.name} (${f.size<1048576?Math.ceil(f.size/1024)+' كيلوبايت':(f.size/1048576).toFixed(1)+' ميغابايت'})`:''}
+fi.onchange=()=>fi.files[0]&&setF(fi.files[0]);$('#frm').onclick=()=>{setF(null);fi.focus()};
+const dr=$('#drop');dr.ondragover=e=>{e.preventDefault();dr.classList.add('over')};dr.ondragleave=()=>dr.classList.remove('over');dr.ondrop=e=>{e.preventDefault();dr.classList.remove('over');e.dataTransfer.files[0]&&setF(e.dataTransfer.files[0])};
+
+// التحقق
+const today=()=>{const d=new Date;return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,0)}-${String(d.getDate()).padStart(2,0)}`};
+$$('input[type=date]').forEach(e=>e.min=today());
+const val=e=>e.dataset.chips?e.querySelector(':checked')?.value||'':e.tagName==='SELECT'?(e.value&&e.selectedOptions[0].text):/area|num|tel/.test(e.dataset.type)?digits(e.value):e.value.trim();
+const tel=v=>v.replace(/[\s()-]/g,'').replace(/^(\+|00)?9640?/,'0');
+function check(e){const v=val(e),t=e.dataset.type;if(!v)return e.dataset.req||'';
+ if(t==='tel'&&!/^07\d{9}$/.test(tel(v)))return 'الرقم غير مكتمل. اكتبه 11 رقماً ويبدأ بـ 07.';
+ if(t==='area'&&!(+v>=30&&+v<=5000))return 'اكتب المساحة رقماً بين 30 و5000 متر مربع.';
+ if(t==='num'&&!(/^\d+$/.test(v)&&+v>0))return 'اكتب رقماً صحيحاً، 1 أو أكثر.';
+ if(t==='date'&&v<today())return e.dataset.req;return ''}
+function setE(e,t){const f=e.closest('.f');let b=f.querySelector('.e');if(!b){b=document.createElement('div');b.className='e';b.id=(e.id||e.dataset.chips.split('|')[0])+'-e';f.append(b)}b.textContent=t;f.classList.toggle('bad',!!t);
+ (e.dataset.chips?[...e.querySelectorAll('input')]:[e]).forEach(i=>{t?i.setAttribute('aria-invalid','true'):i.removeAttribute('aria-invalid');t?i.setAttribute('aria-describedby',b.id):i.removeAttribute('aria-describedby')})}
+const fields=f=>[...f.querySelectorAll('[data-label]')].filter(e=>!e.closest('[hidden]'));
+function again(id){$('#'+id).hidden=false;$(`#${id}-done`).hidden=true}
+for(const id of ['fc','fp']){const f=$('#'+id),d=$(`#${id}-done`);
+ f.addEventListener('focusout',e=>{const x=e.target;if(x.dataset.label&&x.value.trim()&&!x.dataset.chips)setE(x,check(x))});
+ for(const ev of ['input','change'])f.addEventListener(ev,e=>{const x=e.target.closest('[data-label]');if(x&&x.closest('.f').classList.contains('bad')&&!check(x))setE(x,'')});
+ f.onsubmit=e=>{e.preventDefault();const L=fields(f);let bad=null;L.forEach(x=>{const m=check(x);setE(x,m);if(m&&!bad)bad=x.dataset.chips?x.querySelector('input'):x});
+  if(id==='fp'&&/thesis|research|book/.test(pt.value)&&!file){ferr('اختر الملف الذي تريد طباعته.');if(!bad||bad.compareDocumentPosition(fi)&2)bad=fi}
+  if(bad){bad.focus({preventScroll:true});bad.closest('.f').scrollIntoView({block:'center'});return}
+  const rows=L.map(x=>[x.dataset.label,x.dataset.type==='tel'?tel(val(x)):val(x)]).filter(r=>r[1]);if(id==='fp'&&file&&!fbox.hidden)rows.splice(1,0,['الملف',file.name]);
+  d.innerHTML='<h2>الطلب جاهز، لكنه لم يُرسل</h2><p>هذه معاينة للتصميم. بعد نشر الموقع، يصل الطلب لموظف المكتب بهذا الشكل:</p><dl></dl><div><button class="btn wa" type="button">ابدأ طلباً جديداً</button></div>';
+  const l=d.querySelector('dl');rows.forEach(([a,b])=>{const t=document.createElement('dt'),v=document.createElement('dd');t.textContent=a;v.textContent=b;if(a==='الموبايل')v.innerHTML=`<bdi dir="ltr">${b}</bdi>`;l.append(t,v)});
+  d.querySelector('button').onclick=()=>{again(id);scrollTo(0,0)};
+  f.reset();if(id==='fp'){setF(null);type()}else iso();f.hidden=true;d.hidden=false;d.focus({preventScroll:true});d.scrollIntoView({block:'center'})}}
+type();iso();go(true);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
