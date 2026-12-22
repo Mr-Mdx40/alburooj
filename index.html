@@ -83,6 +83,13 @@ nav a:hover{background:var(--buff-l)}nav a[aria-current]{font-weight:700;box-sha
 .privacy{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start}
 .privacy svg{width:34px;height:40px}
 
+.models{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.models figure{margin:0}.models img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:var(--buff-l)}
+.models figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding-top:10px}
+.models b{font:600 18px/1.4 "Changa",Tahoma,sans-serif}.models a{font-weight:700;font-size:15px;color:var(--deep);text-underline-offset:4px;padding:6px 0}
+#v-home .models figure:nth-child(n+4){display:none}
+@media(max-width:820px){.models{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}#v-home .models figure:nth-child(n+3){display:none}}
+@media(max-width:330px){.models{grid-template-columns:minmax(0,1fr)}#v-home .models figure:nth-child(3){display:none}}
 .proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
 .proj figure{margin:0}.proj .pic{aspect-ratio:4/3;background:var(--glaze);display:grid;place-items:center;position:relative;overflow:hidden}
 .proj .pic svg{position:absolute;inset:0;width:100%;height:100%;opacity:.38}.proj .pic .miss{position:relative}
@@ -182,7 +189,7 @@ footer .logo{color:#fff;margin:0 0 10px}footer li a{display:inline-flex;align-it
 
 <div class="band dark"><div class="w"><div class="head"><h2>كيف نمشي بالعمل معك</h2></div><ol class="steps" data-steps></ol></div></div>
 
-<div class="band"><div class="w"><div class="head"><h2>مشاريعنا</h2><p>صورة وخريطة لكل بيت، مع المساحة وعدد الطوابق.</p></div><div class="proj" data-proj></div><div class="row"><a class="btn wa" href="#projects">شاهد كل المشاريع</a></div></div></div>
+<div class="band"><div class="w"><div class="head"><h2>نماذج تصاميم 3D</h2><p>اختر الواجهة القريبة من ذوقك، ونرسم لك خريطة وواجهة تناسب قطعتك.</p></div><div class="models" data-models></div><div class="row"><a class="btn wa" href="#projects">شاهد كل النماذج</a></div></div></div>
 
 <div class="band buff"><div class="w"><div class="head"><h2>داخل المكتب: مكتبة وطباعة</h2><p>اختر الخدمة وأرسل ملفك من الموقع، ثم استلم الطلب من المكتب.</p></div><div class="shelf" data-shelf></div></div></div>
 </section>
@@ -196,9 +203,10 @@ footer .logo{color:#fff;margin:0 0 10px}footer li a{display:inline-flex;align-it
 </section>
 
 <section class="view" id="v-projects">
-<div class="page dark ph"><img class="bg" src="img/hero.jpg" alt="" loading="lazy"><div class="w"><h1>مشاريعنا</h1><p>كل مشروع بصورته وخريطته ومساحته وعدد طوابقه.</p></div></div>
-<div class="band"><div class="w"><div class="proj" data-proj></div></div></div>
-<div class="band pale"><div class="w"><div class="head" style="margin:0"><h2>عندك قطعة أرض؟</h2><p>أرسل مساحتها وموقعها، ونحدد معك موعد استشارة.</p></div><div class="row" style="margin-top:20px"><a class="btn main" href="#consult">احجز استشارة هندسية</a></div></div></div>
+<div class="page dark ph"><img class="bg" src="img/hero.jpg" alt="" loading="lazy"><div class="w"><h1>مشاريعنا</h1><p>نماذج تصاميم 3D للواجهات، ومشاريع المكتب المنفذة.</p></div></div>
+<div class="band"><div class="w"><div class="head"><h2>نماذج تصاميم 3D</h2><p>نماذج واجهات تساعدك تحدد ذوقك. اختر واحداً وأخبرنا برقمه عند حجز الاستشارة.</p></div><div class="models" data-models></div></div></div>
+<div class="band pale"><div class="w"><div class="head"><h2>مشاريع منفذة</h2><p>صورة وخريطة لكل بيت، مع المساحة وعدد الطوابق.</p></div><div class="proj" data-proj></div></div></div>
+<div class="band dark"><div class="w"><div class="head" style="margin:0"><h2>عندك قطعة أرض؟</h2><p>أرسل مساحتها وموقعها، ونحدد معك موعد استشارة.</p></div><div class="row" style="margin-top:20px"><a class="btn main" href="#consult">احجز استشارة هندسية</a></div></div></div>
 </section>
 
 <section class="view" id="v-library">
@@ -303,6 +311,7 @@ fill('services',[['plans','تصميم خرائط البيوت','نوزع الغ�
 fill('steps',[['الاستشارة','نعرف مساحة الأرض وعدد الطوابق وما تحتاجه العائلة.'],['الخريطة الأولى','نرسم توزيع الغرف ونعرضه عليك.'],['التعديل والاعتماد','نعدل معك حتى توافق على الخريطة النهائية.'],['البناء والإشراف','ننفذ العمل، أو نشرف على مقاولك.'],['الاستلام','نفحص البيت معك قبل أن تستلمه.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join(''));
 
 
+fill('models',['واجهة بيضاء ورمادية بثلاثة طوابق مع كسوة خشبية وإنارة مخفية','واجهة ركنية بثلاثة طوابق بإطارات بيضاء وطابوق أحمر وسياج حجري','واجهة حجرية فاتحة مع خشب بني ونوافذ طولية عالية','واجهة بيضاء بخطوط مائلة ومظلة معدنية على السطح','واجهة بيضاء مع جدار مرمري رمادي مائل وشرفات زجاجية','واجهة كريمية بزوايا منحنية ونوافذ واسعة وشرفات بسياج داكن'].map((a,i)=>{const n=['١','٢','٣','٤','٥','٦'][i];return `<figure><img src="img/model${i+1}.jpg" alt="${a}" width="720" height="900" loading="lazy"><figcaption><b>نموذج ${n}</b><a href="#consult">اطلب تصميماً مثله</a></figcaption></figure>`}).join(''));
 fill('proj',['بيت','بيت','بيت'].map(()=>`<figure><div class="pic"><svg viewBox="-14 -34 634 368" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#planart" x="-14" y="-34" width="634" height="368"/></svg><span class="miss">[ناقص: صورة المشروع]</span></div><figcaption><dl><dt>المساحة</dt><dd><span class="miss">[ناقص]</span></dd><dt>عدد الطوابق</dt><dd><span class="miss">[ناقص]</span></dd><dt>الموقع</dt><dd><span class="miss">[ناقص]</span></dd></dl></figcaption></figure>`).join(''));
 
 fill('shelf',[['thesis','أطاريح ورسائل','طباعة وتجليد الأطاريح ورسائل الماجستير وبحوث التخرج','أرسل ملفك'],['book','ملازم وكتب','تصميم وطباعة الملازم والكتب','اطلب ملزمة'],['stat','قرطاسية','دفاتر وأقلام ولوازم الدراسة والمكتب','أرسل قائمتك'],['shirt','تيشيرتات','طباعة صورة أو شعار أو نص','اطلب تيشيرت'],['mug','أكواب','للهدايا والمناسبات والشركات','اطلب كوباً'],['sign','إعلانات ضوئية','للمحلات والشركات والعيادات','اطلب إعلاناً']].map(([k,a,b,c])=>`<a href="#print" data-type="${k}"><img src="img/${k}.jpg" alt="" loading="lazy" width="800" height="600"><div><b>${a}</b><span>${b}</span><u>${c}</u></div></a>`).join(''));
