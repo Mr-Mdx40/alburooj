@@ -130,6 +130,7 @@ aside ol{display:grid;gap:12px;counter-reset:a}aside ol li{counter-increment:a;d
 .done{border:2px solid var(--glaze);border-radius:6px;padding:clamp(20px,4vw,40px);display:grid;gap:20px}
 .done dl{border-block:1px solid var(--line);padding-block:18px}.done dd{font-weight:500;overflow-wrap:anywhere}
 .info{display:grid;gap:0}.info>div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}.info b{font-family:"Changa",Tahoma,sans-serif;font-size:19px;font-weight:600}
+.map.live{display:block;padding:0;border:1px solid var(--line);background:#fff;overflow:hidden}.map.live iframe{display:block;width:100%;height:340px;border:0}.map.live p{padding:12px 16px;margin:0}.map.live a{font-weight:700;color:var(--deep);text-underline-offset:4px}
 .map{min-height:340px;display:grid;place-items:center;background:var(--buff-l);border:1.5px dashed #6b7a94;border-radius:4px;padding:20px;text-align:center}
 footer{background:var(--deep);color:#fff;padding-block:48px 36px;border-top:9px solid var(--yel)}
 footer .w{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:30px}footer h3{font-size:19px;margin-bottom:8px}
@@ -288,7 +289,7 @@ footer .logo{color:#fff;margin:0 0 10px}footer li a{display:inline-flex;align-it
 <section class="view" id="v-contact">
 <div class="page dark"><div class="w"><h1>اتصل بنا</h1><p>للبناء والخرائط، احجز موعداً قبل الزيارة. للمكتبة، تفضل مباشرة خلال الدوام.</p></div></div>
 <div class="band"><div class="w split map-row"><div><div class="info"><div><b>العنوان</b><span>بابل، القاسم، شارع مدرسة دجلة</span></div><div><b>الموبايل</b><span><a href="tel:+9647804245977"><bdi dir="ltr">0780 424 5977</bdi></a></span></div><div><b>واتساب</b><span><bdi dir="ltr">0780 424 5977</bdi></span></div><div><b>أوقات الدوام</b><span><span class="miss">[ناقص: الأيام والساعات]</span></span></div></div><div class="row"><button class="btn main" type="button" data-wa>راسلنا على واتساب</button></div></div>
-<div class="map"><div><h3>خريطة الوصول</h3><p style="margin-top:8px"><span class="miss">[ناقص: موقع المكتب على خرائط Google]</span></p></div></div></div></div>
+<div class="map" data-map><div><h3>خريطة الوصول</h3><p style="margin-top:8px"><span class="miss">[ناقص: موقع المكتب على خرائط Google]</span></p></div></div></div></div>
 </section>
 </main>
 
@@ -308,6 +309,9 @@ const WHATSAPP='9647804245977';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const fill=(k,h)=>$$(`[data-${k}]`).forEach(e=>e.innerHTML=h);
 
+/* موقع المكتب: اكتب الإحداثيات هنا مثل '32.3012,44.6789' حتى تظهر الخريطة بصفحة اتصل بنا */
+const MAP_COORDS='';
+if(/^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/.test(MAP_COORDS))$$('[data-map]').forEach(e=>{e.classList.add('live');e.innerHTML=`<iframe title="موقع مكتب البروج الهندسي على الخريطة" loading="lazy" referrerpolicy="no-referrer" src="https://www.google.com/maps?q=${MAP_COORDS}&z=16&hl=ar&output=embed"></iframe><p><a href="https://www.google.com/maps?q=${MAP_COORDS}" target="_blank" rel="noopener">افتح الموقع في خرائط Google</a></p>`});
 fill('services',[['plans','تصميم خرائط البيوت','نوزع الغرف حسب مساحة أرضك وحاجة عائلتك، ونعدل الخريطة معك قبل اعتمادها.'],['build','تنفيذ البناء','نبني البيت على الخريطة المعتمدة، من الأساس إلى التسليم.'],['supervise','الإشراف الهندسي','يبني مقاولك، ونتابع نحن الموقع ونتأكد أن التنفيذ مطابق للخريطة.']].map(([k,a,b])=>`<li><img src="img/${k}.jpg" alt="" loading="lazy" width="1000" height="750"><h3>${a}</h3><p>${b}</p></li>`).join(''));
 fill('steps',[['الاستشارة','نعرف مساحة الأرض وعدد الطوابق وما تحتاجه العائلة.'],['الخريطة الأولى','نرسم توزيع الغرف ونعرضه عليك.'],['التعديل والاعتماد','نعدل معك حتى توافق على الخريطة النهائية.'],['البناء والإشراف','ننفذ العمل، أو نشرف على مقاولك.'],['الاستلام','نفحص البيت معك قبل أن تستلمه.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join(''));
 
