@@ -225,6 +225,11 @@ footer{border-top-width:4px}
 .models figure:hover img,.cards li:hover img{transform:scale(1.04)}
 .team li{transition:transform .25s}.team li:hover{transform:scale(1.03)}
 @media(hover:none){.tiles a:hover,.shelf a:hover img,.models figure:hover img,.cards li:hover img,.team li:hover{transform:none}}
+/* خلفية الموقع: زخرفة نجمة هندسية ذهبية خفيفة، وشعار المكتب كعلامة مائية */
+body{background:#fbf9f4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cg fill='none' stroke='%23b8923f' stroke-opacity='.24' stroke-width='1'%3E%3Crect x='26' y='26' width='36' height='36'/%3E%3Cpath d='M44 18.5 69.5 44 44 69.5 18.5 44z'/%3E%3Cpath d='M44 0v18.5M44 69.5V88M0 44h18.500M69.5 44H88M0 0l26 26M88 0 62 26M0 88l26-26M88 88 62 62'/%3E%3C/g%3E%3C/svg%3E") 0 0/88px 88px}
+body::before{content:"";position:fixed;z-index:-1;inset:auto auto -90px -90px;width:min(74vw,640px);aspect-ratio:1;background:url(logo-ink.png) center/contain no-repeat;opacity:.055;pointer-events:none}
+.pale{background:#efe6d299}
+header{background:#fbf9f4f5}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.tiles a:hover,.tiles a:focus-visible,.shelf a:hover,.shelf a:hover img,.models figure:hover img,.cards li:hover img,.team li:hover{transform:none}}
 </style>
 </head>
