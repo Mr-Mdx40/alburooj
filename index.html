@@ -398,7 +398,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const fill=(k,h)=>$$(`[data-${k}]`).forEach(e=>e.innerHTML=h);
 
 /* موقع المكتب: اكتب الإحداثيات هنا مثل '32.3012,44.6789' حتى تظهر الخريطة بصفحة اتصل بنا */
-const MAP_COORDS='';
+const MAP_COORDS='32.300216,44.683750';
 if(/^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/.test(MAP_COORDS))$$('[data-map]').forEach(e=>{e.classList.add('live');e.innerHTML=`<iframe title="موقع مكتب البروج الهندسي على الخريطة" loading="lazy" referrerpolicy="no-referrer" src="https://www.google.com/maps?q=${MAP_COORDS}&z=16&hl=ar&output=embed"></iframe><p><a href="https://www.google.com/maps?q=${MAP_COORDS}" target="_blank" rel="noopener">افتح الموقع في خرائط Google</a></p>`});
 fill('services',[['plans','تصميم خرائط البيوت','نوزع الغرف حسب مساحة أرضك وحاجة عائلتك، ونعدل الخريطة معك قبل اعتمادها.'],['build','تنفيذ البناء','نبني البيت على الخريطة المعتمدة، من الأساس إلى التسليم.'],['supervise','الإشراف الهندسي','يبني مقاولك، ونتابع نحن الموقع ونتأكد أن التنفيذ مطابق للخريطة.']].map(([k,a,b])=>`<li><img src="img/${k}.jpg" alt="" loading="lazy" width="1000" height="750"><h3>${a}</h3><p>${b}</p></li>`).join(''));
 fill('steps',[['الاستشارة','نعرف مساحة الأرض وعدد الطوابق وما تحتاجه العائلة.'],['الخريطة الأولى','نرسم توزيع الغرف ونعرضه عليك.'],['التعديل والاعتماد','نعدل معك حتى توافق على الخريطة النهائية.'],['البناء والإشراف','ننفذ العمل، أو نشرف على مقاولك.'],['الاستلام','نفحص البيت معك قبل أن تستلمه.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join(''));
