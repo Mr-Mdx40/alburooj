@@ -230,6 +230,42 @@ body{background:#fbf9f4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 body::before{content:"";position:fixed;z-index:-1;inset:auto auto -90px -90px;width:min(74vw,640px);aspect-ratio:1;background:url(logo-ink.png) center/contain no-repeat;opacity:.055;pointer-events:none}
 .pale{background:#efe6d299}
 header{background:#fbf9f4f5}
+/* خلفية واحدة للموقع كله: كحلي بزخرفة ذهبية وشعار المكتب */
+:root{--mute:#b9c2d3;--line:#ffffff26;--err:#ff9d93}
+body{background:#0d2240 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cg fill='none' stroke='%23d9a441' stroke-opacity='.17' stroke-width='1'%3E%3Crect x='26' y='26' width='36' height='36'/%3E%3Cpath d='M44 18.5 69.5 44 44 69.5 18.5 44z'/%3E%3Cpath d='M44 0v18.5M44 69.5V88M0 44h18.500M69.5 44H88M0 0l26 26M88 0 62 26M0 88l26-26M88 88 62 62'/%3E%3C/g%3E%3C/svg%3E") 0 0/88px 88px;color:#f3efe6}
+body::before{background-image:url(logo-gold.png);opacity:.07}
+.dark,.trio,.page,footer{background-color:transparent;background-image:none}
+.ph{background-color:var(--deep)}
+.pale,.buff{background:#ffffff0b}
+footer{background-color:#081629d9}
+:focus-visible{outline-color:var(--yel)}
+header{background:#0d2240f5;border-bottom-color:#ffffff1f}
+.logo{color:#fff}nav a:hover{background:#ffffff17}
+.shelf a,.team li,.chips span,.drop,.map.live,.filter button{color:var(--ink)}
+.shelf a,.team li{border-color:transparent}
+.filter button[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:var(--deep)}
+.filter button{border-color:#fff}
+.models a,aside ol li::before{color:var(--yel)}
+.map{background:#ffffff0d;border-color:#d9a44199}
+.done{border-color:#d9a44199;background:#ffffff0a}.file{border-color:#ffffff59}
+.info>div{border-bottom-color:#ffffff26}
+.e{color:#ffb4ab}
+.wa{border-color:#fff}
+@media(max-width:1080px){nav{background:#0d2240;border-bottom-color:#ffffff1f}.bar{background:#0d2240;border-top-color:#ffffff1f}}
+/* لون وزخرفة لكل قسم: الرئيسية كحلي بنجمة، المكتب أزرق مخططات بشبكة، المطبعة عنابي بنقاط طباعة، المكتبة أخضر بمعينات */
+:root{--bgd:#081629}
+body.t-eng{--deep:#0a3644;--glaze:#16606f;--bgd:#06242e;background-image:linear-gradient(#d9a4412b 1px,transparent 1px),linear-gradient(90deg,#d9a4412b 1px,transparent 1px),linear-gradient(#ffffff0f 1px,transparent 1px),linear-gradient(90deg,#ffffff0f 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+body.t-press{--deep:#3b1428;--glaze:#6c2a49;--bgd:#270b1a;background-image:radial-gradient(#d9a44133 1.700px,transparent 2.200px),radial-gradient(#ffffff14 1.700px,transparent 2.200px);background-size:22px 22px,22px 22px;background-position:0 0,11px 11px}
+body.t-lib{--deep:#103a2b;--glaze:#1f6549;--bgd:#0a261c;background-image:linear-gradient(45deg,#d9a44126 1px,transparent 1px),linear-gradient(-45deg,#d9a44126 1px,transparent 1px);background-size:30px 30px}
+body{background-color:var(--deep);transition:background-color .3s}
+header{background:var(--deep)}footer{background-color:var(--bgd)}.note{background:var(--bgd)}
+.ph::after{background:linear-gradient(color-mix(in srgb,var(--deep) 58%,transparent),color-mix(in srgb,var(--deep) 95%,transparent))}
+.tiles a:nth-child(1){background:linear-gradient(170deg,#1b7183 0%,#0d4554 45%,#062630 100%)}
+.tiles a:nth-child(2){background:linear-gradient(170deg,#8a3760 0%,#551e3a 45%,#2b0d1c 100%)}
+.tiles a:nth-child(3){background:linear-gradient(170deg,#2a7d5b 0%,#164d38 45%,#0a281d 100%)}
+.tiles svg{stroke:#ffffffb3}
+.page.lib:not(.ph){background:transparent;color:#fff;border-bottom:4px solid var(--yel)}.page.lib:not(.ph) p{color:#ece7db}
+@media(max-width:1080px){nav,.bar{background:var(--deep)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.tiles a:hover,.tiles a:focus-visible,.shelf a:hover,.shelf a:hover img,.models figure:hover img,.cards li:hover img,.team li:hover{transform:none}}
 </style>
 </head>
@@ -252,7 +288,7 @@ header{background:#fbf9f4f5}
 </defs></svg>
 
 <header><div class="w">
-<a class="logo" href="#home"><img src="logo-ink.png" alt="" width="48" height="48"><span>مكتب البروج الهندسي</span></a>
+<a class="logo" href="#home"><img src="logo-gold.png" alt="" width="48" height="48"><span>مكتب البروج الهندسي</span></a>
 <nav id="nav" aria-label="القائمة الرئيسية"><a href="#engineering">المكتب الهندسي</a><a href="#press">المطبعة</a><a href="#library">المكتبة</a><a href="#projects">مشاريعنا</a><a href="#contact">اتصل بنا</a></nav>
 <button class="btn wa" data-wa type="button"><svg aria-hidden="true"><use href="#wa"/></svg>واتساب</button>
 <button class="btn wa" id="menu" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
@@ -423,6 +459,7 @@ const nav=$('#nav'),menu=$('#menu');
 function shut(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
 function go(first){let k=location.hash.slice(1);if(!(k in titles))k='home';
  $$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+k));
+ document.body.className=({engineering:'t-eng',consult:'t-eng',projects:'t-eng',press:'t-press',print:'t-press',library:'t-lib'})[k]||'';
  $$('#nav a').forEach(a=>{const h=a.hash.slice(1),on=h===k||(k==='consult'&&h==='engineering')||(k==='print'&&h==='press');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
  const c=$('#barcta'),lib=k==='press';c.hidden=k==='consult'||k==='print'||k==='contact'||k==='library';c.href=lib?'#print':'#consult';c.textContent=lib?'أرسل طلب طباعة':'احجز استشارة';
  document.title=(titles[k]?titles[k]+' | ':'')+'مكتب البروج الهندسي';shut();
