@@ -283,6 +283,18 @@ header nav a{font-family:"El Messiri",Tajawal,sans-serif;font-size:17px;font-wei
 header nav a:hover{background:#ffffff1f;color:var(--yel)}
 header nav a[aria-current],header nav a[aria-current]:hover{border-radius:999px;background:var(--yel);color:var(--deep);font-weight:700;box-shadow:0 2px 8px #0004}
 }
+/* زر اللغة والاتجاه الإنكليزي */
+.lang{font:600 15px/1 Tajawal,sans-serif;color:var(--yel);background:none;border:1.5px solid var(--yel);border-radius:999px;min-height:44px;padding:4px 16px;cursor:pointer;transition:background .15s,color .15s}
+.lang:hover{background:var(--yel);color:var(--deep)}.lang:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:1080px){.lang{margin-inline-start:auto;padding-inline:12px;font-size:14px}header .w{gap:10px}}
+[dir=ltr] .ph.wide::after{transform:scaleX(-1)}
+[dir=ltr] .ph.wide .bg{object-position:right center}
+[dir=ltr] .pressbg .bg{transform:none}
+[dir=ltr] .tiles u i{display:inline-block;transform:scaleX(-1)}
+@media(min-width:521px){[dir=ltr] header .logo small{font-size:16.5px}}
+
+@media(max-width:820px){[dir=ltr] .pressbg .bg{object-position:62% center}}
+@media(max-width:520px){[dir=ltr] header .logo{font-size:15px}[dir=ltr] header .logo small{font-size:10.5px}}
 .tiles svg{stroke:#c9d4e6;stroke-width:1.800;opacity:1;width:clamp(170px,19vw,250px)}.tiles svg .g{stroke:var(--yel)}
 .tiles a:hover svg,.tiles a:focus-visible svg{stroke:#fff}
 @media(max-width:820px){.tiles a,.tiles a:nth-child(2){grid-template-columns:minmax(0,1fr) 116px}.tiles svg{width:92px;margin-inline-end:16px}}
@@ -331,6 +343,7 @@ footer .logo{margin:0;font-size:24px}.logo small{display:block;font:400 14px/1.4
 <header><div class="w">
 <a class="logo" href="#home"><img src="logo-gold.png" alt="" width="48" height="48"><span>مكتب البروج الهندسي<small>كـــل مـــا تحتـــاجـــه فـــي مكـــان واحـــد</small></span></a>
 <nav id="nav" aria-label="القائمة الرئيسية"><a href="#engineering">المكتب الهندسي</a><a href="#press">المطبعة</a><a href="#library">المكتبة</a><a href="#projects">مشاريعنا</a><a href="#contact">اتصل بنا</a></nav>
+<button class="lang" id="lang" type="button" lang="en" aria-label="Switch to English">English</button>
 <button class="btn wa" id="menu" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
 </div></header>
 
@@ -573,5 +586,6 @@ type();iso();go(true);
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script src="en.js"></script>
 </body>
 </html>
