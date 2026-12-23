@@ -273,7 +273,7 @@ const b=document.getElementById('lang');
 if(b){b.onclick=()=>{try{localStorage.setItem('lang',en?'ar':'en')}catch(e){}location.reload()}}
 if(!en)return;
 const h=document.documentElement;h.lang='en';h.dir='ltr';
-if(b){b.textContent='عربي';b.lang='ar';b.setAttribute('aria-label','التحويل إلى العربية')}
+if(b){b.setAttribute('aria-label','التحويل إلى العربية');b.title='عربي'}
 const title=()=>{const t=tr(document.title);if(t)document.title=t};
 walk(document.body);title();
 new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData')txt(m.target);else if(m.type==='attributes')el(m.target);else m.addedNodes.forEach(walk)}}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTR});

@@ -295,6 +295,10 @@ header nav a[aria-current],header nav a[aria-current]:hover{border-radius:999px;
 
 @media(max-width:820px){[dir=ltr] .pressbg .bg{object-position:62% center}}
 @media(max-width:520px){[dir=ltr] header .logo{font-size:15px}[dir=ltr] header .logo small{font-size:10.5px}}
+.trio h1{width:fit-content;max-width:100%}.trio h1::after{width:100%}
+.lang,.lang:hover{border:0;background:none;padding:6px;min-height:44px;min-width:44px;display:inline-grid;place-items:center;border-radius:8px}.lang svg{height:24px;width:auto;border-radius:3px;box-shadow:0 0 0 1.5px #ffffff73;transition:transform .15s}.lang:hover svg{transform:scale(1.1)}.lang .iq,[dir=ltr] .lang .uk{display:none}[dir=ltr] .lang .iq{display:block}
+@media(max-width:1080px){.lang{padding:6px}}
+@media(max-width:520px){header .w{gap:6px}header .logo{gap:8px}header .logo img{width:40px;height:40px}html:not([dir=ltr]) header .logo span{white-space:nowrap;font-size:16.5px}#menu{padding-inline:11px;font-size:15px}.lang svg{height:20px}}
 .tiles svg{stroke:#c9d4e6;stroke-width:1.800;opacity:1;width:clamp(170px,19vw,250px)}.tiles svg .g{stroke:var(--yel)}
 .tiles a:hover svg,.tiles a:focus-visible svg{stroke:#fff}
 @media(max-width:820px){.tiles a,.tiles a:nth-child(2){grid-template-columns:minmax(0,1fr) 116px}.tiles svg{width:92px;margin-inline-end:16px}}
@@ -343,7 +347,7 @@ footer .logo{margin:0;font-size:24px}.logo small{display:block;font:400 14px/1.4
 <header><div class="w">
 <a class="logo" href="#home"><img src="logo-gold.png" alt="" width="48" height="48"><span>مكتب البروج الهندسي<small>كـــل مـــا تحتـــاجـــه فـــي مكـــان واحـــد</small></span></a>
 <nav id="nav" aria-label="القائمة الرئيسية"><a href="#engineering">المكتب الهندسي</a><a href="#press">المطبعة</a><a href="#library">المكتبة</a><a href="#projects">مشاريعنا</a><a href="#contact">اتصل بنا</a></nav>
-<button class="lang" id="lang" type="button" lang="en" aria-label="Switch to English">English</button>
+<button class="lang" id="lang" type="button" aria-label="Switch to English" title="English"><svg class="uk" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc1"><path d="M0,0v30h60v-30z"/></clipPath><clipPath id="ukc2"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><g clip-path="url(#ukc1)"><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc2)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg><svg class="iq" viewBox="0 0 60 40" aria-hidden="true"><path fill="#CE1126" d="M0 0h60v13.4H0z"/><path fill="#fff" d="M0 13.3h60v13.4H0z"/><path fill="#000" d="M0 26.6h60V40H0z"/><text x="30" y="23.6" text-anchor="middle" font-family="Tajawal,sans-serif" font-weight="700" font-size="9.5" fill="#007A3D" direction="rtl">الله أكبر</text></svg></button>
 <button class="btn wa" id="menu" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
 </div></header>
 
